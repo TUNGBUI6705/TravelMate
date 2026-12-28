@@ -1,0 +1,86 @@
+@font-face{font-family:Be Vietnam Pro;src:url('/fonts/be_vietnam_pro_regular.ttf') format('truetype');font-display:swap;font-weight:400}
+@font-face{font-family:Be Vietnam Pro;src:url('/fonts/be_vietnam_pro_semibold.ttf') format('truetype');font-display:swap;font-weight:600 800}
+:root{--base:#fbf9f4;--surface:#fff;--subtle:#f5f3ee;--ink:#1b1c19;--muted:#3f4947;--line:#dce3df;--teal:#09695f;--soft:#e2f2ed;--warning:#923c25;--warm:#f8e9e2;color:var(--ink);background:var(--base);font:14px/1.55 'Be Vietnam Pro',system-ui,sans-serif}
+*,*::before,*::after{box-sizing:border-box}
+select{font:inherit;padding:9px 11px;background:var(--subtle);border:1px solid var(--line);border-radius:8px;color:var(--ink)}
+.inline-edit{font-size:12px;margin-top:4px}
+.notice-preview{padding:14px;border:1px solid var(--line);border-radius:8px;background:var(--subtle);overflow-wrap:anywhere}
+.notice-preview p{white-space:pre-wrap;margin:4px 0 0}
+body{margin:0;min-width:320px}button,input,textarea{font:inherit}button{cursor:pointer}button:disabled{cursor:wait;opacity:.65}
+a{color:var(--teal)}:focus-visible{outline:3px solid #148577;outline-offset:3px}h1,h2,p{margin-top:0}h1,h2{line-height:1.25}
+h1{font-size:clamp(26px,4vw,36px);letter-spacing:-.04em;margin-bottom:8px}h2{font-size:19px;letter-spacing:-.02em}
+small,.muted,.page-title p{color:var(--muted)}small{display:block}svg{flex-shrink:0}
+.shell{display:grid;grid-template-columns:230px minmax(0,1fr);min-height:100vh}.sidebar{background:var(--subtle);padding:22px 14px;border-right:1px solid var(--line);height:100vh;position:sticky;top:0;overflow:auto}.brand{display:flex;align-items:center;gap:10px;font-size:18px;font-weight:700;margin:0 8px 28px}.brand span{display:grid;place-items:center;background:var(--teal);color:white;border-radius:12px;width:42px;height:42px}.brand small{font-size:11px;font-weight:400}
+.sidebar nav{margin-bottom:20px}.sidebar nav h2{color:var(--muted);font-size:11px;padding-left:12px;margin:14px 0 6px}.sidebar nav a{display:flex;align-items:center;gap:10px;padding:10px 12px;color:var(--muted);text-decoration:none;border-radius:8px}.sidebar nav a:hover,.sidebar nav a.active{background:var(--soft);color:#004f47}.sidebar nav a.active{font-weight:600}
+.work{min-width:0}.topbar,.account,.page-title,.toolbar,.actions,.pagination{display:flex;align-items:center;gap:12px}.topbar{position:sticky;top:0;z-index:2;justify-content:flex-end;padding:10px 26px;background:var(--base);border-bottom:1px solid var(--line);min-height:63px}.account{text-align:right}.account small{font-size:11px}.content{max-width:1500px;margin:auto;padding:28px}.page-title{justify-content:space-between;flex-wrap:wrap;margin-bottom:18px}.page-title p{margin-bottom:0}
+.icon,.secondary,.primary{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:8px;border:1px solid var(--line);padding:9px 14px;text-decoration:none;min-height:40px}.icon,.secondary{background:var(--surface);color:var(--ink)}.primary{background:var(--teal);border-color:var(--teal);color:white}.primary:hover{background:#004f47}.icon{width:42px;padding:0}.compact{display:none}.back,.row-link{display:inline-flex;align-items:center;gap:6px;text-decoration:none}.back{margin-bottom:16px}.row-link{white-space:nowrap}.badge{display:inline-flex;padding:2px 8px;border-radius:6px;background:var(--soft);color:#004f47;font-size:12px}.badge.warning{background:var(--warm);color:var(--warning)}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:14px;min-width:0}.feedback,.detail-sheet,.form{padding:20px}.feedback.error{background:var(--warm);border-color:#f0d3c4;color:var(--warning)}.hero{min-height:230px;display:flex;align-items:center;color:white;border-radius:16px;padding:clamp(20px,4vw,44px);background:linear-gradient(90deg,#143631 0%,#143631e8 36%,#14363118 100%),url('/travelmate-hoi-an.jpg') center 54%/cover}.hero h2{font-size:clamp(22px,4vw,34px);margin-bottom:8px}.hero p{max-width:34ch}.hero .primary{background:#fff;color:#004f47;border-color:#fff}.kpis,.totals{display:grid;grid-template-columns:repeat(auto-fit,minmax(155px,1fr));gap:14px;margin:18px 0}.stat,.totals .panel{padding:16px}.stat p{margin:8px 0 2px}.stat strong,.totals strong{display:block;font-size:26px;line-height:1.2}.stat a{display:inline-flex;align-items:center;gap:4px;margin-top:10px;text-decoration:none}.metric-icon{background:var(--soft);color:var(--teal);width:40px;height:40px;border-radius:9px;display:grid;place-items:center}
+.toolbar,.pagination{flex-wrap:wrap;margin:14px 0}.toolbar form,.search{display:flex;align-items:center;gap:8px}.toolbar .search{border:1px solid var(--line);border-radius:8px;background:var(--surface);padding-left:10px}.search input{border:0;background:transparent}.pagination{justify-content:flex-end}.table-wrap{overflow:auto}.table-wrap table{border-collapse:collapse;width:100%;min-width:530px;text-align:left}th,td{padding:11px 13px;border-bottom:1px solid var(--line);vertical-align:top}th{background:var(--subtle);color:var(--muted);white-space:nowrap;font-weight:600}tr:last-child td{border-bottom:0}td{max-width:38ch;overflow-wrap:anywhere}tbody tr:hover{background:#fbfdfc}
+input,textarea{padding:9px 11px;background:var(--subtle);border:1px solid var(--line);border-radius:8px;color:var(--ink);min-width:0}label{display:grid;gap:5px;font-weight:600}textarea{resize:vertical}
+.form,.signin form,.day-stack{display:grid;gap:15px}.form{margin-top:12px}.form-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}fieldset{border:1px solid var(--line);border-radius:8px}.checks{display:flex;flex-wrap:wrap;gap:8px 14px}.checks label{display:flex;align-items:center;gap:5px}.cover{display:block;width:100%;max-height:300px;object-fit:cover;border-radius:10px;margin-bottom:14px}.detail-sheet h2{margin-bottom:10px}.tabs{overflow:auto;display:flex;gap:5px;margin:8px 0 16px;border-bottom:1px solid var(--line)}.tabs a{white-space:nowrap;text-decoration:none;padding:9px;color:var(--muted)}.tabs .selected{color:var(--teal);border-bottom:2px solid var(--teal);font-weight:600}
+.timeline{list-style:none;padding:0;margin:0;display:grid;gap:12px}.timeline li{display:grid;grid-template-columns:55px auto;gap:12px}.timeline li div{border-left:2px solid var(--soft);padding-left:12px}.timeline p{margin:2px 0;color:var(--muted)}.timeline .badge{margin-left:8px}
+.signin{min-height:100vh;display:grid;grid-template-columns:1fr 1fr}.signin-image{background:linear-gradient(130deg,#14363145,#14363118),url('/travelmate-hoi-an.jpg') center/cover}.signin-content{width:min(100%,430px);margin:auto;padding:24px}.signin-content .brand{margin-left:0}.signin-content .feedback{margin:10px 0}.signin-content form button{gap:12px}
+@media(max-width:860px){.shell{display:block}.compact{display:inline-flex}.topbar{justify-content:space-between}.sidebar{display:none;position:fixed;top:63px;left:0;bottom:0;z-index:4;height:auto;width:min(270px,85vw);box-shadow:0 12px 25px #24342e25}.sidebar.visible{display:block}.content{padding:20px}.signin{grid-template-columns:1fr}.signin-image{height:200px}.signin-content{margin:20px auto 40px}}
+@media(max-width:460px){.content{padding:16px}.topbar{padding:10px 16px}.hero{min-height:195px}.toolbar form{width:100%}.toolbar form input{flex:1}.toolbar .search{max-width:calc(100% - 54px)}}
+
+.actions{flex-wrap:wrap}
+.table-media{display:flex;align-items:center;gap:10px}
+.table-media .media-image,.scope-results .media-image{width:54px;height:42px;flex:0 0 auto;border-radius:7px}
+.table-media .media-placeholder span,.scope-results .media-placeholder span{display:none}
+.media-image{display:block;width:100%;object-fit:cover;aspect-ratio:4/3;background:#ebece5}
+.media-placeholder{display:grid;gap:4px;align-content:center;justify-items:center;color:#4a635d;font-size:12px}
+.detail-layout{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:18px;align-items:start}
+.detail-cover{height:clamp(150px,28vw,340px);border-radius:10px;margin-bottom:15px}
+.activity-image{width:120px;height:76px;border-radius:8px;margin:0 0 8px}
+.editor-preview{max-width:360px;border-radius:10px}
+.gallery-section{display:grid;gap:18px}
+.media-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:14px}
+.media-grid figure{margin:0;overflow:hidden}
+.media-grid figcaption{padding:12px}
+.media-open{display:block;width:100%;padding:0;border:0;background:none}
+.media-open:disabled{opacity:1;cursor:default}
+.media-dialog{width:min(850px,92vw);max-height:88vh;padding:12px;border:0;border-radius:14px;background:white}
+.media-dialog::backdrop{background:#172824c9}
+.media-dialog .icon{display:flex;margin:0 0 8px auto}
+.media-dialog .media-image{max-height:72vh;object-fit:contain}
+.scope-results{display:flex;flex-wrap:wrap;gap:8px;padding:12px}
+.map-panel{overflow:hidden;isolation:isolate}
+.map-canvas{height:clamp(260px,45vh,450px);background-color:#e9eeea;background-image:linear-gradient(#d5e3dd 1px,transparent 1px),linear-gradient(90deg,#d5e3dd 1px,transparent 1px);background-size:26px 26px}
+.map-foot{display:flex;align-items:center;gap:8px;padding:12px;border-top:1px solid var(--line);color:var(--muted)}
+.map-number{display:grid;place-items:center;border:2px solid #fff;border-radius:50%;background:#0f766e;color:white;font-weight:700;box-shadow:0 1px 5px #23403862}
+.map-number.chosen{background:#1e40af}
+.map-legend{display:grid;gap:6px;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));list-style:none;margin:0;padding:0 12px 12px;max-height:240px;overflow:auto}
+.map-legend button{width:100%;text-align:left;border:1px solid var(--line);border-radius:8px;background:white;color:var(--ink);padding:7px}
+.map-legend button.chosen,.map-legend button:hover{background:var(--soft)}
+.map-legend b{display:inline-grid;place-items:center;color:white;background:var(--teal);border-radius:50%;width:20px;height:20px}
+.map-open{margin-top:10px}
+.map-toolbar{margin:0;align-items:flex-end}
+.route-legs{margin:0;padding-left:22px}
+.checkbox{display:flex;align-items:center;align-self:end;min-height:42px;gap:8px}
+.chart-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.chart-card{padding:17px;overflow:hidden}
+.chart-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
+.chart-heading small{white-space:nowrap}
+.chart-bars{display:grid;gap:11px;list-style:none;margin:3px 0 15px;padding:0}
+.chart-bars li{display:grid;grid-template-columns:minmax(84px,1.15fr) minmax(34px,1.7fr) minmax(36px,auto);align-items:center;gap:8px}
+.chart-bars a{display:inline-flex;align-items:center;gap:4px}
+.chart-bars strong{text-align:right;font-variant-numeric:tabular-nums}
+.chart-track{background:#edf0ee;border-radius:5px;height:13px;overflow:hidden}
+.chart-track i{display:block;height:100%;border-radius:5px}
+.chart-card details{font-size:12px;color:var(--muted)}
+.chart-card details table{margin-top:8px;width:100%;border-collapse:collapse}
+.chart-card details td:last-child{text-align:right}
+.line-plot{width:100%;height:auto}
+.line-plot text{fill:#425852;font-family:inherit;font-size:13px}
+.chart-guide{stroke:#dce7e2;stroke-dasharray:3 4}
+.report-filters{display:flex;align-items:flex-end;flex-wrap:wrap;gap:10px;padding:14px}
+.report-filters label{min-width:100px;flex:1;font-size:12px}
+.report-filters input,.report-filters select{width:100%;font-size:13px}
+.report-period{align-self:flex-end}
+.report-period button{padding:7px}
+.report-source{margin-top:12px;color:var(--muted);font-size:12px}
+.analytics-kpis .stat:nth-child(2) .metric-icon{background:#e9f0ff}
+.analytics-kpis .stat:nth-child(3) .metric-icon{background:#f1e9fa}
+.analytics-kpis .stat:nth-child(5) .metric-icon{background:#fbeed9}
+@media(max-width:920px){.detail-layout,.chart-grid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:460px){.report-period{width:100%}.report-filters label{min-width:120px}.chart-card{padding:12px}.chart-bars li{gap:5px;font-size:12px}.table-media .media-image{width:43px;height:37px}.map-panel .map-canvas{height:260px}}
